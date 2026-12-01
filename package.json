@@ -19,7 +19,7 @@
         "gridjs": "^6.2.0",
         "sass": "^1.107.0",
         "sass-loader": "^17.1.0",
-        "vanilla-cookieconsent": "^3.1.0",
+        "vanilla-cookieconsent": "^3.3.0",
         "webpack": "^5.112.2",
         "webpack-cli": "^7.2.3"
     },
