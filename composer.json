@@ -49,7 +49,7 @@
     "require-dev": {
         "deployer/deployer": "^7.5",
         "friendsofphp/php-cs-fixer": "^3.95",
-        "friendsoftwig/twigcs": "^6.6",
+        "friendsoftwig/twigcs": "^6.7",
         "maglnet/composer-require-checker": "^4.18",
         "phpstan/extension-installer": "^1.4",
         "phpstan/phpstan": "^1.12",
