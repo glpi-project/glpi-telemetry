@@ -14,7 +14,7 @@
         "echarts": "^6.1.0",
         "eslint": "^10.13.0",
         "file-loader": "^6.2.0",
-        "flag-icons": "^7.6.0",
+        "flag-icons": "^7.10.0",
         "globals": "^17.13.0",
         "gridjs": "^6.2.0",
         "sass": "^1.107.0",
